@@ -1,0 +1,14 @@
+C:\Users\hp\StudentGrading\GradingApp\bin\Debug\net9.0\GradingApp.exe
+C:\Users\hp\StudentGrading\GradingApp\bin\Debug\net9.0\GradingApp.deps.json
+C:\Users\hp\StudentGrading\GradingApp\bin\Debug\net9.0\GradingApp.runtimeconfig.json
+C:\Users\hp\StudentGrading\GradingApp\bin\Debug\net9.0\GradingApp.dll
+C:\Users\hp\StudentGrading\GradingApp\bin\Debug\net9.0\GradingApp.pdb
+C:\Users\hp\StudentGrading\GradingApp\obj\Debug\net9.0\GradingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\StudentGrading\GradingApp\obj\Debug\net9.0\GradingApp.AssemblyInfoInputs.cache
+C:\Users\hp\StudentGrading\GradingApp\obj\Debug\net9.0\GradingApp.AssemblyInfo.cs
+C:\Users\hp\StudentGrading\GradingApp\obj\Debug\net9.0\GradingApp.csproj.CoreCompileInputs.cache
+C:\Users\hp\StudentGrading\GradingApp\obj\Debug\net9.0\GradingApp.dll
+C:\Users\hp\StudentGrading\GradingApp\obj\Debug\net9.0\refint\GradingApp.dll
+C:\Users\hp\StudentGrading\GradingApp\obj\Debug\net9.0\GradingApp.pdb
+C:\Users\hp\StudentGrading\GradingApp\obj\Debug\net9.0\GradingApp.genruntimeconfig.cache
+C:\Users\hp\StudentGrading\GradingApp\obj\Debug\net9.0\ref\GradingApp.dll
